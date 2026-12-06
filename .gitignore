@@ -17,3 +17,8 @@ upd/
 design/artboard-*.png
 design/image-2.png
 .kimi-design/
+android/.gradle/
+android/app/build/
+android/local.properties
+*.jks
+*.keystore
